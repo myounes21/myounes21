@@ -39,9 +39,9 @@ An 11-node LangGraph graph where two AI teams argue opposing sides of any topic 
 ---
 
 ### 📖 [LOGOS](https://github.com/myounes21/logos) — Arabic Code Reasoning Distillation
-> `PyTorch` `QLoRA` `GRPO` `HuggingFace` `DeepSeek-R1` `Qwen2.5-Coder-3B` `Unsloth` `W&B`
+> `PyTorch` `QLoRA` `GRPO` `HuggingFace` `DeepSeek-R1` `Qwen2.5-Coder-7B` `Unsloth` `W&B`
 
-Distilled DeepSeek-R1's chain-of-thought reasoning into Qwen2.5-Coder-7B using process supervision. Built a 600-problem Arabic programming dataset and applied QLoRA + GRPO alignment — achieving **+40% relative improvement** in unit-test pass rate on a held-out Arabic algorithmic benchmark.
+Distilled DeepSeek-R1's chain-of-thought reasoning into Qwen2.5-Coder-7B using process supervision. Built a ~1,450-problem Arabic programming dataset and applied QLoRA + GRPO alignment with LLM-as-a-Judge rewards — achieving a **3x increase** in unit-test pass rate and a **7x increase** in Arabic reasoning scores on a held-out algorithmic benchmark.
 
 ---
 
