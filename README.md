@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Muhammed Younes 👋</h1>
 
-<h3 align="center">AI Engineer | LLM Systems | RAG | Multi-Agent Orchestration</h3>
+<h3 align="center">AI Engineer | NLP & LLM Systems | RAG | Multi-Agent Orchestration</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/muhammed-younes"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
