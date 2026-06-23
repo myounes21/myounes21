@@ -1,55 +1,85 @@
-# Muhammed Younes
+<h1 align="center">Muhammed Younes</h1>
 
-AI Engineer focused on LLM Systems, Retrieval-Augmented Generation (RAG), Agentic AI, and Model Alignment.
+<h3 align="center">AI Engineer | LLM Systems | RAG | Agentic AI | NLP</h3> <p align="center"> <a href="https://linkedin.com/in/muhammed-younes"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:muhammedyounes30@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a> </p>
 
-📍 Egypt
-🎓 B.Tech. Computer Science (Expected Jun 2026)
-🔗 LinkedIn: https://linkedin.com/in/muhammed-younes
-📧 [muhammedyounes30@gmail.com](mailto:muhammedyounes30@gmail.com)
+---
+
+## About
+
+Computer Science graduate and AI Engineer focused on building end-to-end LLM systems.
+
+My work spans Retrieval-Augmented Generation (RAG), agentic AI, model alignment, fine-tuning, evaluation frameworks, and AI infrastructure. I enjoy taking ideas from research papers and turning them into systems that can be deployed, evaluated, and improved in production-like environments.
+
+Currently interested in AI Engineering, LLM Engineering, Applied AI, and Generative AI.
 
 ---
 
 ## Featured Projects
 
-### Atticus
+### 🏛️ Atticus — Self-Hosted Legal RAG Platform
 
-Self-hosted legal RAG platform for secure document retrieval and AI-assisted legal research.
+A legal AI workspace designed for secure document retrieval, case isolation, and AI-assisted legal research.
 
 **Stack:** FastAPI · LangChain · Qdrant · Elasticsearch · Redis · PostgreSQL · Docker
 
-### LOGOS
+🔗 https://github.com/myounes21/atticus
 
-Arabic code reasoning alignment project distilling DeepSeek-R1 reasoning into Qwen2.5-Coder-7B using SFT and GRPO.
+---
 
-**Stack:** PyTorch · Transformers · Hugging Face · TRL · PEFT · W&B
+### 📖 LOGOS — Arabic Reasoning Model Alignment
 
-### STOA
+Distilling DeepSeek-R1 reasoning into Qwen2.5-Coder-7B for Arabic programming tasks using SFT and GRPO.
 
-Multi-agent adversarial debate framework where AI teams research, critique, and defend positions before a final judgment.
+**Stack:** PyTorch · Transformers · Hugging Face · PEFT · TRL · W&B
 
-**Stack:** LangGraph · FastAPI · WebSockets · Gemini · Tavily
+🔗 https://github.com/myounes21/logos
+
+---
+
+### ⚔️ STOA — Multi-Agent Debate Framework
+
+An adversarial multi-agent system where AI teams research, critique, and defend positions before a final judgment.
+
+**Stack:** LangGraph · FastAPI · Gemini · Tavily · WebSockets
+
+🔗 https://github.com/myounes21/stoa
 
 ---
 
 ## Core Technologies
 
-**Languages**
-Python · SQL
+### AI & LLM Systems
 
-**AI / LLM Systems**
-PyTorch · Transformers · LangChain · LangGraph · RAG · Fine-Tuning · Agentic AI
+`PyTorch` `Transformers` `LangChain` `LangGraph`
+`RAG` `Agentic AI` `Fine-Tuning`
+`SFT` `GRPO` `Prompt Engineering`
 
-**Infrastructure**
-FastAPI · Docker · PostgreSQL · Redis · Elasticsearch · Qdrant
+### Retrieval & Search
+
+`Qdrant` `Elasticsearch`
+`BM25` `RRF Fusion`
+`CrossEncoder Reranking`
+
+### Backend & Infrastructure
+
+`FastAPI` `Docker`
+`PostgreSQL` `Redis`
+`Celery` `GitHub Actions`
+
+### Languages
+
+`Python` `SQL`
 
 ---
 
 ## Certifications
 
-* ALX Data Science Program
-* Deep Learning Specialization — DeepLearning.AI
-* Mathematics for Machine Learning — DeepLearning.AI
+- Data Science Program — ALX Africa
+- Deep Learning Specialization — DeepLearning.AI
+- Mathematics for Machine Learning — DeepLearning.AI
 
 ---
 
-Open to AI Engineer, LLM Engineer, and Applied AI opportunities.
+<p align="center">
+Building AI systems that move beyond demos and into real-world applications.
+</p>
